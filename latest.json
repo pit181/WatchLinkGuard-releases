@@ -1,13 +1,13 @@
 {
-  "versionCode": 15,
-  "versionName": "0.1.14",
+  "versionCode": 16,
+  "versionName": "0.1.15",
   "apk": "watchlinkguard-debug.apk",
-  "size": 27155242,
-  "sha256": "b94f3bff1e66b798d7bba753e6d0707a7b1a57f9e28ee849ed0366ba4b578586",
-  "notes": "Watch update fixes: accept /wlg/apk/<sha> channel path (the old exact match ignored every transfer), prepare message + expedited foreground job; watch 0.1.6 (code 7), app 0.1.14 (code 15)",
-  "watchVersionCode": 7,
-  "watchVersionName": "0.1.6",
+  "size": 27155230,
+  "sha256": "9446d8032bbc7118fea06826366570ff6ebfb4b07ce75129c585d712a1e06a4d",
+  "notes": "Version bump to test the hands-off phone and watch update: app 0.1.15 (code 16), watch 0.1.7 (code 8)",
+  "watchVersionCode": 8,
+  "watchVersionName": "0.1.7",
   "watchApk": "watchlinkguard-wear-debug.apk",
   "watchSize": 7845300,
-  "watchSha256": "2ab027a009c28320d2fea5131bf67f22d396e85352b203e94ecc85c415ccb112"
+  "watchSha256": "6d382594d8d6e186865a35bab6d092eaac6098100d1e34f78b1801e2d9e3225f"
 }
