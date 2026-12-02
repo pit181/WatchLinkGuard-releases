@@ -1,0 +1,13 @@
+{
+  "versionCode": 13,
+  "versionName": "0.1.12",
+  "apk": "watchlinkguard-debug.apk",
+  "size": 27153754,
+  "sha256": "9f1bef425e11e84d1ee849d8727b85a4432811f9286c62a210e221d32728a783",
+  "notes": "Self-update from a public download repo, watch checks and result report, capability check, Bluetooth wake step, watch alerts, watch log, unit tests; app 0.1.12 (code 13), watch 0.1.5 (code 6), guard 0.1.3",
+  "watchVersionCode": 6,
+  "watchVersionName": "0.1.5",
+  "watchApk": "watchlinkguard-wear-debug.apk",
+  "watchSize": 7842084,
+  "watchSha256": "a22cda1dde451061a1c44620018ad23a6dbf2f159cddaeebfdea0cae64b4def0"
+}
