@@ -1,13 +1,13 @@
 {
-  "versionCode": 22,
-  "versionName": "0.1.21",
+  "versionCode": 23,
+  "versionName": "0.1.22",
   "apk": "watchlinkguard-debug.apk",
-  "size": 27534674,
-  "sha256": "06c7ea71fbfb8d53afc25c8960cdf95dd41822b045bd3d0bec2f5e2388fd1a90",
-  "notes": "Updates survive OnePlus: download and watch send run as a foreground service, and a cut-off install is retried after 30 minutes; app 0.1.21 (code 22)",
-  "watchVersionCode": 9,
-  "watchVersionName": "0.1.8",
+  "size": 27534678,
+  "sha256": "c1ee7970dd4a8b1c54a73c8f5715148a53b3e3e10019d5f3864031d2b9b8de53",
+  "notes": "Check build for the update service; app 0.1.22 (code 23), watch 0.1.9 (code 10)",
+  "watchVersionCode": 10,
+  "watchVersionName": "0.1.9",
   "watchApk": "watchlinkguard-wear-debug.apk",
   "watchSize": 7848384,
-  "watchSha256": "199852ea18dfa8179e81a9a6207c570a7406cf2e77c2a217e7db210cf2bb2a9e"
+  "watchSha256": "9d517bd449fdec5e87bc5ed97a25279ba778a540dc70912d48bb1192db1250c2"
 }
