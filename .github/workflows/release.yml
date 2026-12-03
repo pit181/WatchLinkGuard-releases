@@ -1,0 +1,51 @@
+name: Release
+
+# The private source repository pushes the two APKs and latest.json here with a deploy key. That push starts this
+# workflow, which creates the GitHub Release with this repository's own per-run token. No personal token anywhere.
+on:
+  push:
+    branches: [main]
+    paths: [latest.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Check latest.json against the APKs, then create or update the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          name=$(jq -er .versionName latest.json)
+          code=$(jq -er .versionCode latest.json)
+          [[ "$name" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "bad versionName"; exit 1; }
+          [[ "$code" =~ ^[0-9]+$ ]] || { echo "bad versionCode"; exit 1; }
+          phone=watchlinkguard-debug.apk
+          watch=watchlinkguard-wear-debug.apk
+          echo "$(jq -er .sha256 latest.json)  $phone" | sha256sum -c -
+          echo "$(jq -er .watchSha256 latest.json)  $watch" | sha256sum -c -
+          {
+            jq -r '.notes // ""' latest.json
+            echo
+            echo "Phone app: $name (code $code), SHA-256 $(jq -r .sha256 latest.json)"
+            echo "Watch app: $(jq -r .watchVersionName latest.json) (code $(jq -r .watchVersionCode latest.json)), SHA-256 $(jq -r .watchSha256 latest.json)"
+            echo
+            echo "Debug builds."
+          } > notes.md
+          tag="v$name"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "$phone" "$watch" latest.json --clobber
+            gh release edit "$tag" --notes-file notes.md --latest
+          else
+            gh release create "$tag" "$phone" "$watch" latest.json --title "Watch Link Guard $name (code $code)" --notes-file notes.md --latest
+          fi
