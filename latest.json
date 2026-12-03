@@ -1,13 +1,13 @@
 {
-  "versionCode": 25,
-  "versionName": "0.1.24",
+  "versionCode": 26,
+  "versionName": "0.1.25",
   "apk": "watchlinkguard-debug.apk",
-  "size": 27535838,
-  "sha256": "fee6ccd65bb39d85bf1bdd4ffc8a8c9ea57c14cdedaf2e1b27148fe3233a3ea0",
-  "notes": "Watch CPU busy from idle time; test runs no longer shown as real outages; night and charge texts fixed; app 0.1.24 (code 25), watch 0.1.10 (code 11)",
-  "watchVersionCode": 11,
-  "watchVersionName": "0.1.10",
+  "size": 27539050,
+  "sha256": "dece98fd0feea33334cc7f5c3135cb83b2235166c8f4a836041decde1201af05",
+  "notes": "Watch CPU: compare the cores one by one and say why there is no figure; app 0.1.25 (code 26), watch 0.1.11 (code 12)",
+  "watchVersionCode": 12,
+  "watchVersionName": "0.1.11",
   "watchApk": "watchlinkguard-wear-debug.apk",
-  "watchSize": 7851016,
-  "watchSha256": "bb0b7be209443f2e14af0d2ddc8c4b30c882b5ab722fd981815cd64b76e2940e"
+  "watchSize": 7856864,
+  "watchSha256": "db17256551782866c669848e498d21a5b0c69dcff051527b865c31a31cb80506"
 }
