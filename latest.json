@@ -2,12 +2,12 @@
   "versionCode": 30,
   "versionName": "0.1.29",
   "apk": "watchlinkguard-debug.apk",
-  "size": 27608611,
-  "sha256": "1d081f4a9652a9eecac2f0a90ec03cb6afa14dc8bf80aad0fa7a2aeee0529f1e",
-  "notes": "Alerts carry the app's own name and icon, one switch per kind, quiet hours and buttons on the alert [skip ci]",
-  "watchVersionCode": 12,
-  "watchVersionName": "0.1.11",
+  "size": 27610171,
+  "sha256": "ce0b116c7e7e413077d6b5712413d659b9d7e3ce93513e8cba7102c186bb4b25",
+  "notes": "Watch buzzes on the wrist when it loses the phone (15 s delay, tick when it returns) [skip ci]",
+  "watchVersionCode": 13,
+  "watchVersionName": "0.1.12",
   "watchApk": "watchlinkguard-wear-debug.apk",
-  "watchSize": 7856864,
-  "watchSha256": "db17256551782866c669848e498d21a5b0c69dcff051527b865c31a31cb80506"
+  "watchSize": 7860840,
+  "watchSha256": "05fe02bd86bc20e7dfbae217389bd6837b10f99be6542f3531d755201487f516"
 }
